@@ -2,7 +2,7 @@ from typing import List
 
 def path_to_file_list(path: str) -> List[str]:
     """Reads a file and returns a list of lines in the file"""
-    # Will this be working?
+    # 파일을 읽기 모드('r')로 열어서 줄 단위로 나누는 이 코드만 남깁니다.
     lines = open(path, 'r').read().split('\n')
     return lines
 
